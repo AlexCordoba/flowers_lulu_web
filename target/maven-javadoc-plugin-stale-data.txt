@@ -1,0 +1,87 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-classpath
+'C:/Users/FabioCordoba/.m2/repository/jakarta/platform/jakarta.jakartaee-api/11.0.0-M1/jakarta.jakartaee-api-11.0.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/platform/jakarta.jakartaee-web-api/11.0.0-M1/jakarta.jakartaee-web-api-11.0.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/servlet/jakarta.servlet-api/6.1.0-M1/jakarta.servlet-api-6.1.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/servlet/jsp/jakarta.servlet.jsp-api/4.0.0-M1/jakarta.servlet.jsp-api-4.0.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/data/jakarta-data-api/1.0.0-M1/jakarta-data-api-1.0.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/enterprise/jakarta.enterprise.cdi-el-api/4.1.0-M1/jakarta.enterprise.cdi-el-api-4.1.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/el/jakarta.el-api/6.0.0-M1/jakarta.el-api-6.0.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/servlet/jsp/jstl/jakarta.servlet.jsp.jstl-api/3.0.0/jakarta.servlet.jsp.jstl-api-3.0.0.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/faces/jakarta.faces-api/4.1.0-M1/jakarta.faces-api-4.1.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/websocket/jakarta.websocket-api/2.2.0-M1/jakarta.websocket-api-2.2.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/websocket/jakarta.websocket-client-api/2.2.0-M1/jakarta.websocket-client-api-2.2.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/ejb/jakarta.ejb-api/4.0.1/jakarta.ejb-api-4.0.1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.2.0-M1/jakarta.persistence-api-3.2.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/validation/jakarta.validation-api/3.1.0-M1/jakarta.validation-api-3.1.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/authentication/jakarta.authentication-api/3.1.0-M1/jakarta.authentication-api-3.1.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/security/enterprise/jakarta.security.enterprise-api/4.0.0-M1/jakarta.security.enterprise-api-4.0.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/enterprise/concurrent/jakarta.enterprise.concurrent-api/3.1.0-M1/jakarta.enterprise.concurrent-api-3.1.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/platform/jakarta.jakartaee-core-api/11.0.0-M1/jakarta.jakartaee-core-api-11.0.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/ws/rs/jakarta.ws.rs-api/3.1.0/jakarta.ws.rs-api-3.1.0.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/json/jakarta.json-api/2.1.0/jakarta.json-api-2.1.0.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/json/bind/jakarta.json.bind-api/3.0.0/jakarta.json.bind-api-3.0.0.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/annotation/jakarta.annotation-api/3.0.0-M1/jakarta.annotation-api-3.0.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/interceptor/jakarta.interceptor-api/2.2.0-M1/jakarta.interceptor-api-2.2.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/enterprise/jakarta.enterprise.cdi-api/4.1.0-M1/jakarta.enterprise.cdi-api-4.1.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/enterprise/jakarta.enterprise.lang-model/4.1.0-M1/jakarta.enterprise.lang-model-4.1.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/jms/jakarta.jms-api/3.1.0/jakarta.jms-api-3.1.0.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.2/jakarta.activation-api-2.1.2.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/mail/jakarta.mail-api/2.1.2/jakarta.mail-api-2.1.2.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/resource/jakarta.resource-api/2.1.0/jakarta.resource-api-2.1.0.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/authorization/jakarta.authorization-api/3.0.0-M1/jakarta.authorization-api-3.0.0-M1.jar;C:/Users/FabioCordoba/.m2/repository/jakarta/batch/jakarta.batch-api/2.1.1/jakarta.batch-api-2.1.1.jar;C:/Users/FabioCordoba/.m2/repository/com/mysql/mysql-connector-j/8.3.0/mysql-connector-j-8.3.0.jar;C:/Users/FabioCordoba/.m2/repository/com/google/protobuf/protobuf-java/3.25.1/protobuf-java-3.25.1.jar;C:/Users/FabioCordoba/.m2/repository/org/glassfish/web/jakarta.servlet.jsp.jstl/3.0.1/jakarta.servlet.jsp.jstl-3.0.1.jar'
+-encoding
+'UTF-8'
+-protected
+-sourcepath
+'C:/Users/FabioCordoba/Desktop/Alex/ALEXCORDOBA_AA2_EV02/flowers_lulu_web/src/main/java;C:/Users/FabioCordoba/Desktop/Alex/ALEXCORDOBA_AA2_EV02/flowers_lulu_web/target/generated-sources/annotations'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/FabioCordoba/Desktop/Alex/ALEXCORDOBA_AA2_EV02/flowers_lulu_web/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'flowers_lulu_web-1.0-SNAPSHOT 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'flowers_lulu_web-1.0-SNAPSHOT 1.0-SNAPSHOT API'
+com.mycompany.flowers_lulu_web.dao
+com.mycompany.flowers_lulu_web
+com.mycompany.flowers_lulu_web.model
+com.mycompany.flowers_lulu_web.resources
+com.mycompany.flowers_lulu_web.servlet
+C:\Users\FabioCordoba\.m2\repository\jakarta\platform\jakarta.jakartaee-api\11.0.0-M1\jakarta.jakartaee-api-11.0.0-M1.jar = 1781221520668
+C:\Users\FabioCordoba\.m2\repository\jakarta\platform\jakarta.jakartaee-web-api\11.0.0-M1\jakarta.jakartaee-web-api-11.0.0-M1.jar = 1781221520437
+C:\Users\FabioCordoba\.m2\repository\jakarta\servlet\jakarta.servlet-api\6.1.0-M1\jakarta.servlet-api-6.1.0-M1.jar = 1781221520499
+C:\Users\FabioCordoba\.m2\repository\jakarta\servlet\jsp\jakarta.servlet.jsp-api\4.0.0-M1\jakarta.servlet.jsp-api-4.0.0-M1.jar = 1781221520464
+C:\Users\FabioCordoba\.m2\repository\jakarta\data\jakarta-data-api\1.0.0-M1\jakarta-data-api-1.0.0-M1.jar = 1781221520737
+C:\Users\FabioCordoba\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-el-api\4.1.0-M1\jakarta.enterprise.cdi-el-api-4.1.0-M1.jar = 1781221520531
+C:\Users\FabioCordoba\.m2\repository\jakarta\el\jakarta.el-api\6.0.0-M1\jakarta.el-api-6.0.0-M1.jar = 1781221520697
+C:\Users\FabioCordoba\.m2\repository\jakarta\servlet\jsp\jstl\jakarta.servlet.jsp.jstl-api\3.0.0\jakarta.servlet.jsp.jstl-api-3.0.0.jar = 1781221520757
+C:\Users\FabioCordoba\.m2\repository\jakarta\faces\jakarta.faces-api\4.1.0-M1\jakarta.faces-api-4.1.0-M1.jar = 1781221520633
+C:\Users\FabioCordoba\.m2\repository\jakarta\websocket\jakarta.websocket-api\2.2.0-M1\jakarta.websocket-api-2.2.0-M1.jar = 1781221520805
+C:\Users\FabioCordoba\.m2\repository\jakarta\websocket\jakarta.websocket-client-api\2.2.0-M1\jakarta.websocket-client-api-2.2.0-M1.jar = 1781221521041
+C:\Users\FabioCordoba\.m2\repository\jakarta\ejb\jakarta.ejb-api\4.0.1\jakarta.ejb-api-4.0.1.jar = 1781221520755
+C:\Users\FabioCordoba\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar = 1731807738794
+C:\Users\FabioCordoba\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0-M1\jakarta.persistence-api-3.2.0-M1.jar = 1781221520786
+C:\Users\FabioCordoba\.m2\repository\jakarta\validation\jakarta.validation-api\3.1.0-M1\jakarta.validation-api-3.1.0-M1.jar = 1781221520806
+C:\Users\FabioCordoba\.m2\repository\jakarta\authentication\jakarta.authentication-api\3.1.0-M1\jakarta.authentication-api-3.1.0-M1.jar = 1781221521137
+C:\Users\FabioCordoba\.m2\repository\jakarta\security\enterprise\jakarta.security.enterprise-api\4.0.0-M1\jakarta.security.enterprise-api-4.0.0-M1.jar = 1781221520835
+C:\Users\FabioCordoba\.m2\repository\jakarta\enterprise\concurrent\jakarta.enterprise.concurrent-api\3.1.0-M1\jakarta.enterprise.concurrent-api-3.1.0-M1.jar = 1781221521137
+C:\Users\FabioCordoba\.m2\repository\jakarta\platform\jakarta.jakartaee-core-api\11.0.0-M1\jakarta.jakartaee-core-api-11.0.0-M1.jar = 1781221520891
+C:\Users\FabioCordoba\.m2\repository\jakarta\ws\rs\jakarta.ws.rs-api\3.1.0\jakarta.ws.rs-api-3.1.0.jar = 1781221520886
+C:\Users\FabioCordoba\.m2\repository\jakarta\json\jakarta.json-api\2.1.0\jakarta.json-api-2.1.0.jar = 1781221521231
+C:\Users\FabioCordoba\.m2\repository\jakarta\json\bind\jakarta.json.bind-api\3.0.0\jakarta.json.bind-api-3.0.0.jar = 1781221521163
+C:\Users\FabioCordoba\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0-M1\jakarta.annotation-api-3.0.0-M1.jar = 1781221521262
+C:\Users\FabioCordoba\.m2\repository\jakarta\interceptor\jakarta.interceptor-api\2.2.0-M1\jakarta.interceptor-api-2.2.0-M1.jar = 1781221521338
+C:\Users\FabioCordoba\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-api\4.1.0-M1\jakarta.enterprise.cdi-api-4.1.0-M1.jar = 1781221521184
+C:\Users\FabioCordoba\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar = 1731807742773
+C:\Users\FabioCordoba\.m2\repository\jakarta\enterprise\jakarta.enterprise.lang-model\4.1.0-M1\jakarta.enterprise.lang-model-4.1.0-M1.jar = 1781221521414
+C:\Users\FabioCordoba\.m2\repository\jakarta\jms\jakarta.jms-api\3.1.0\jakarta.jms-api-3.1.0.jar = 1781221521230
+C:\Users\FabioCordoba\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.2\jakarta.activation-api-2.1.2.jar = 1733782362186
+C:\Users\FabioCordoba\.m2\repository\jakarta\mail\jakarta.mail-api\2.1.2\jakarta.mail-api-2.1.2.jar = 1781221521285
+C:\Users\FabioCordoba\.m2\repository\jakarta\resource\jakarta.resource-api\2.1.0\jakarta.resource-api-2.1.0.jar = 1781221521287
+C:\Users\FabioCordoba\.m2\repository\jakarta\authorization\jakarta.authorization-api\3.0.0-M1\jakarta.authorization-api-3.0.0-M1.jar = 1781221521681
+C:\Users\FabioCordoba\.m2\repository\jakarta\batch\jakarta.batch-api\2.1.1\jakarta.batch-api-2.1.1.jar = 1781221521729
+C:\Users\FabioCordoba\.m2\repository\com\mysql\mysql-connector-j\8.3.0\mysql-connector-j-8.3.0.jar = 1731807765537
+C:\Users\FabioCordoba\.m2\repository\com\google\protobuf\protobuf-java\3.25.1\protobuf-java-3.25.1.jar = 1781139731928
+C:\Users\FabioCordoba\.m2\repository\org\glassfish\web\jakarta.servlet.jsp.jstl\3.0.1\jakarta.servlet.jsp.jstl-3.0.1.jar = 1781222423455
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\src\main\java = 1781221515520
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\generated-sources\annotations = 1781225089370
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\allclasses-index.html = 1781225092564
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\allpackages-index.html = 1781225092566
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\element-list = 1781225092441
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\help-doc.html = 1781225092588
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\index-all.html = 1781225092583
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\index.html = 1781225092548
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\jquery-ui.overrides.css = 1781225092603
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\member-search-index.js = 1781225092571
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\module-search-index.js = 1781225092567
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\overview-summary.html = 1781225092585
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\overview-tree.html = 1781225092544
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\package-search-index.js = 1781225092568
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\script.js = 1781225092591
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\search.js = 1781225092593
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\serialized-form.html = 1781225092484
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\stylesheet.css = 1781225092590
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\tag-search-index.js = 1781225092572
+C:\Users\FabioCordoba\Desktop\Alex\ALEXCORDOBA_AA2_EV02\flowers_lulu_web\target\reports\apidocs\type-search-index.js = 1781225092569

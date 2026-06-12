@@ -1,0 +1,14 @@
+com\mycompany\flowers_lulu_web\model\DetalleVenta.class
+com\mycompany\flowers_lulu_web\model\Venta.class
+com\mycompany\flowers_lulu_web\JakartaRestConfiguration.class
+com\mycompany\flowers_lulu_web\servlet\ReporteServlet.class
+com\mycompany\flowers_lulu_web\model\Cliente.class
+com\mycompany\flowers_lulu_web\servlet\ClienteServlet.class
+com\mycompany\flowers_lulu_web\dao\ProductoDAO.class
+com\mycompany\flowers_lulu_web\dao\ConexionDB.class
+com\mycompany\flowers_lulu_web\servlet\ProductoServlet.class
+com\mycompany\flowers_lulu_web\servlet\VentaServlet.class
+com\mycompany\flowers_lulu_web\model\Producto.class
+com\mycompany\flowers_lulu_web\dao\ClienteDAO.class
+com\mycompany\flowers_lulu_web\resources\JakartaEE11Resource.class
+com\mycompany\flowers_lulu_web\dao\VentaDAO.class

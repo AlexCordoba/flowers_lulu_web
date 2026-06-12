@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.mycompany.flowers_lulu_web"},{"l":"com.mycompany.flowers_lulu_web.dao"},{"l":"com.mycompany.flowers_lulu_web.model"},{"l":"com.mycompany.flowers_lulu_web.resources"},{"l":"com.mycompany.flowers_lulu_web.servlet"}];updateSearchResults();
